@@ -1,0 +1,12 @@
+name,smiles,label
+# label: 1=neurotoxic,0=non-toxic (toy demo; replace with your curated set)
+Caffeine,C1=NC2=C(N1)N(C(=O)N(C2=O)C)C,0
+Aspirin,CC(=O)Oc1ccccc1C(=O)O,0
+Acetaminophen,CC(=O)NC1=CC=C(O)C=C1O,0
+Lidocaine,CCN(CC)CC(=O)N1CCN(CC1)C2=CC=CC=C2,1
+Thalidomide,O=C1NC(=O)C2=CC=CC=C2N1C3=O,1
+Quinine,CC1=C2C(=O)N(CC3=CC=CC=C23)C4=CC=CC=C14,1
+Nicotine,CN1CCC[C@H]1c2cccnc2,1
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,0
+Diazepam,ClC1=CC=C2N=C(NC3=CC=CC=C23)C(=O)N1,1
+Sertraline,Clc1cc(Cl)cc(C2(N)CCN(CC2)c3ccccc3)c1,1
